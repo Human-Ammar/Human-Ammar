@@ -30,7 +30,7 @@ class Ammar:
 
 ---
 
-## 🗺️ Roadmap 
+## 🗺️ Roadmap · رحلة التعلم
 
 ### 🛡️ Red Team Path
 
@@ -56,19 +56,19 @@ flowchart LR
 
 ---
 
-## 🚀 Projects 
+## 🚀 Projects · المشاريع
 
-| Project | About | Tech | Status |
+| Project | About | بالعربي | Tech | Status |
 |---|---|---|---|---|
-| 🛡️ **PIMO** | AI-based antivirus | Python | 🔜 Coming Soon |
-| 🔑 **SHAI** | Password manager | Python | 🔜 Coming Soon |
-| 📡 **Network Intrusion Detection** | Intrusion classification using ML | Python · scikit-learn · NumPy · Matplotlib | ✅ Done |
-| ✋ **Gesture Smart Home** | Hand-gesture home control for people with disabilities | Raspberry Pi · Pixy Cam · Python · OpenCV | ✅ Done |
-| 📚 **Book Management System** | Object-oriented desktop app | C++ · OOP · Qt · CMake | ✅ Done |
+| 🛡️ **PIMO** | AI-based antivirus | أنتي فايرس بالذكاء الاصطناعي | Python | 🔜 Coming Soon |
+| 🔑 **SHAI** | Password manager | مدير كلمات سر | Python | 🔜 Coming Soon |
+| 📡 **Network Intrusion Detection** | Intrusion classification using ML | تصنيف هجمات الشبكة بالتعلم الآلي | Python · scikit-learn · NumPy · Matplotlib | ✅ Done |
+| ✋ **Gesture Smart Home** | Hand-gesture home control for people with disabilities | تحكم في البيت بإشارات اليد لذوي الإعاقة | Raspberry Pi · Pixy Cam · Python · OpenCV | ✅ Done |
+| 📚 **Book Management System** | Object-oriented desktop app | برنامج ديسكتوب لإدارة الكتب | C++ · OOP · Qt · CMake | ✅ Done |
 
 ---
 
-## ⚔️ Tech Stack  
+## ⚔️ Tech Stack · الأدوات
 
 <div align="center">
 
@@ -105,7 +105,7 @@ flowchart LR
 
 ---
 
-## 📬 Connect 
+## 📬 Connect · تواصل معايا
 
 <div align="center">
 
